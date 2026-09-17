@@ -1,0 +1,201 @@
+teacher_id,user_id,full_name,date_of_birth,department,subject,designation,qualification,contact_number,joining_date
+TCH0001,U5001,Amit Sharma,1970-05-07,Computer Science,Python Programming,Assistant Professor,M.Tech,9720000001,2015-07-01
+TCH0002,U5002,Rahul Sharma,1971-10-14,Information Technology,Web Technology,Associate Professor,M.Sc,9720000002,2015-07-18
+TCH0003,U5003,Vikram Sharma,1972-03-21,Commerce,Accountancy,Professor,M.Sc B.Ed,9720000003,2015-08-04
+TCH0004,U5004,Sanjay Sharma,1973-08-01,Business Administration,Marketing Management,HOD,MCA,9720000004,2015-08-21
+TCH0005,U5005,Rajesh Sharma,1974-01-08,Arts,Economics,Lecturer,MBA,9720000005,2015-09-07
+TCH0006,U5006,Manish Sharma,1975-06-15,Science,Physics,Senior Lecturer,Ph.D,9720000006,2015-09-24
+TCH0007,U5007,Nitin Sharma,1976-11-22,Mathematics,Calculus,Assistant Professor,M.Com,9720000007,2015-10-11
+TCH0008,U5008,Anil Sharma,1977-04-02,Engineering,Engineering Mathematics,Associate Professor,M.A,9720000008,2015-10-28
+TCH0009,U5009,Suresh Sharma,1978-09-09,Management,Finance,Professor,M.E,9720000009,2015-11-14
+TCH0010,U5010,Rakesh Sharma,1979-02-16,Computer Science,Data Structures,HOD,B.Ed M.A,9720000010,2015-12-01
+TCH0011,U5011,Deepak Sharma,1980-07-23,Information Technology,Information Systems,Lecturer,M.Tech,9720000011,2015-12-18
+TCH0012,U5012,Mohit Sharma,1981-12-03,Commerce,Business Studies,Senior Lecturer,M.Sc,9720000012,2016-01-04
+TCH0013,U5013,Varun Sharma,1982-05-10,Business Administration,Human Resource Management,Assistant Professor,M.Sc B.Ed,9720000013,2016-01-21
+TCH0014,U5014,Arvind Sharma,1983-10-17,Arts,Political Science,Associate Professor,MCA,9720000014,2016-02-07
+TCH0015,U5015,Prakash Sharma,1984-03-24,Science,Chemistry,Professor,MBA,9720000015,2016-02-24
+TCH0016,U5016,Akash Sharma,1985-08-04,Mathematics,Linear Algebra,HOD,Ph.D,9720000016,2016-03-12
+TCH0017,U5017,Ravi Sharma,1986-01-11,Engineering,Programming,Lecturer,M.Com,9720000017,2016-03-29
+TCH0018,U5018,Kunal Sharma,1987-06-18,Management,Investment Management,Senior Lecturer,M.A,9720000018,2016-04-15
+TCH0019,U5019,Sameer Sharma,1988-11-25,Computer Science,Database Management,Assistant Professor,M.E,9720000019,2016-05-02
+TCH0020,U5020,Abhishek Sharma,1989-04-05,Information Technology,Cyber Security,Associate Professor,B.Ed M.A,9720000020,2016-05-19
+TCH0021,U5021,Neha Sharma,1990-09-12,Commerce,Economics,Professor,M.Tech,9720000021,2016-06-05
+TCH0022,U5022,Priya Sharma,1991-02-19,Business Administration,Business Communication,HOD,M.Sc,9720000022,2016-06-22
+TCH0023,U5023,Pooja Sharma,1992-07-26,Arts,History,Lecturer,M.Sc B.Ed,9720000023,2016-07-09
+TCH0024,U5024,Shreya Sharma,1993-12-06,Science,Biology,Senior Lecturer,MCA,9720000024,2016-07-26
+TCH0025,U5025,Nisha Sharma,1994-05-13,Mathematics,Statistics,HOD,MBA,9720000025,2016-08-12
+TCH0026,U5026,Kavita Sharma,1970-10-20,Engineering,Digital Electronics,Associate Professor,Ph.D,9720000026,2016-08-29
+TCH0027,U5027,Anjali Sharma,1971-03-27,Management,Business Analytics,Professor,M.Com,9720000027,2016-09-15
+TCH0028,U5028,Swati Sharma,1972-08-07,Computer Science,Computer Networks,HOD,M.A,9720000028,2016-10-02
+TCH0029,U5029,Ritika Sharma,1973-01-14,Information Technology,Cloud Computing,Lecturer,M.E,9720000029,2016-10-19
+TCH0030,U5030,Sneha Sharma,1974-06-21,Commerce,Financial Management,Senior Lecturer,B.Ed M.A,9720000030,2016-11-05
+TCH0031,U5031,Aditi Sharma,1975-11-01,Business Administration,Operations Management,Assistant Professor,M.Tech,9720000031,2016-11-22
+TCH0032,U5032,Megha Sharma,1976-04-08,Arts,Sociology,Associate Professor,M.Sc,9720000032,2016-12-09
+TCH0033,U5033,Rashmi Sharma,1977-09-15,Science,Environmental Science,Professor,M.Sc B.Ed,9720000033,2016-12-26
+TCH0034,U5034,Divya Sharma,1978-02-22,Mathematics,Discrete Mathematics,HOD,MCA,9720000034,2017-01-12
+TCH0035,U5035,Simran Sharma,1979-07-02,Engineering,Computer Architecture,Lecturer,MBA,9720000035,2017-01-29
+TCH0036,U5036,Tanvi Sharma,1980-12-09,Management,Strategic Management,Senior Lecturer,Ph.D,9720000036,2017-02-15
+TCH0037,U5037,Ishita Sharma,1981-05-16,Computer Science,Artificial Intelligence,Assistant Professor,M.Com,9720000037,2017-03-04
+TCH0038,U5038,Komal Sharma,1982-10-23,Information Technology,Software Engineering,Associate Professor,M.A,9720000038,2017-03-21
+TCH0039,U5039,Payal Sharma,1983-03-03,Commerce,Taxation,Professor,M.E,9720000039,2017-04-07
+TCH0040,U5040,Sakshi Sharma,1984-08-10,Business Administration,Entrepreneurship,HOD,B.Ed M.A,9720000040,2017-04-24
+TCH0041,U5041,Amit Verma,1985-01-17,Arts,Psychology,Lecturer,M.Tech,9720000041,2017-05-11
+TCH0042,U5042,Rahul Verma,1986-06-24,Science,Research Methodology,Senior Lecturer,M.Sc,9720000042,2017-05-28
+TCH0043,U5043,Vikram Verma,1987-11-04,Mathematics,Numerical Methods,Assistant Professor,M.Sc B.Ed,9720000043,2017-06-14
+TCH0044,U5044,Sanjay Verma,1988-04-11,Engineering,Engineering Mechanics,Associate Professor,MCA,9720000044,2017-07-01
+TCH0045,U5045,Rajesh Verma,1989-09-18,Management,Organizational Behaviour,Professor,MBA,9720000045,2017-07-18
+TCH0046,U5046,Manish Verma,1990-02-25,Computer Science,Python Programming,HOD,Ph.D,9720000046,2017-08-04
+TCH0047,U5047,Nitin Verma,1991-07-05,Information Technology,Web Technology,Lecturer,M.Com,9720000047,2017-08-21
+TCH0048,U5048,Anil Verma,1992-12-12,Commerce,Accountancy,Senior Lecturer,M.A,9720000048,2017-09-07
+TCH0049,U5049,Suresh Verma,1993-05-19,Business Administration,Marketing Management,Assistant Professor,M.E,9720000049,2017-09-24
+TCH0050,U5050,Rakesh Verma,1994-10-26,Arts,Economics,HOD,B.Ed M.A,9720000050,2017-10-11
+TCH0051,U5051,Deepak Verma,1970-03-06,Science,Physics,Professor,M.Tech,9720000051,2017-10-28
+TCH0052,U5052,Mohit Verma,1971-08-13,Mathematics,Calculus,HOD,M.Sc,9720000052,2017-11-14
+TCH0053,U5053,Varun Verma,1972-01-20,Engineering,Engineering Mathematics,Lecturer,M.Sc B.Ed,9720000053,2017-12-01
+TCH0054,U5054,Arvind Verma,1973-06-27,Management,Finance,Senior Lecturer,MCA,9720000054,2017-12-18
+TCH0055,U5055,Prakash Verma,1974-11-07,Computer Science,Data Structures,Assistant Professor,MBA,9720000055,2018-01-04
+TCH0056,U5056,Akash Verma,1975-04-14,Information Technology,Information Systems,Associate Professor,Ph.D,9720000056,2018-01-21
+TCH0057,U5057,Ravi Verma,1976-09-21,Commerce,Business Studies,Professor,M.Com,9720000057,2018-02-07
+TCH0058,U5058,Kunal Verma,1977-02-01,Business Administration,Human Resource Management,HOD,M.A,9720000058,2018-02-24
+TCH0059,U5059,Sameer Verma,1978-07-08,Arts,Political Science,Lecturer,M.E,9720000059,2018-03-13
+TCH0060,U5060,Abhishek Verma,1979-12-15,Science,Chemistry,Senior Lecturer,B.Ed M.A,9720000060,2018-03-30
+TCH0061,U5061,Neha Verma,1980-05-22,Mathematics,Linear Algebra,Assistant Professor,M.Tech,9720000061,2018-04-16
+TCH0062,U5062,Priya Verma,1981-10-02,Engineering,Programming,Associate Professor,M.Sc,9720000062,2018-05-03
+TCH0063,U5063,Pooja Verma,1982-03-09,Management,Investment Management,Professor,M.Sc B.Ed,9720000063,2018-05-20
+TCH0064,U5064,Shreya Verma,1983-08-16,Computer Science,Database Management,HOD,MCA,9720000064,2018-06-06
+TCH0065,U5065,Nisha Verma,1984-01-23,Information Technology,Cyber Security,Lecturer,MBA,9720000065,2018-06-23
+TCH0066,U5066,Kavita Verma,1985-06-03,Commerce,Economics,Senior Lecturer,Ph.D,9720000066,2018-07-10
+TCH0067,U5067,Anjali Verma,1986-11-10,Business Administration,Business Communication,Assistant Professor,M.Com,9720000067,2018-07-27
+TCH0068,U5068,Swati Verma,1987-04-17,Arts,History,Associate Professor,M.A,9720000068,2018-08-13
+TCH0069,U5069,Ritika Verma,1988-09-24,Science,Biology,Professor,M.E,9720000069,2018-08-30
+TCH0070,U5070,Sneha Verma,1989-02-04,Mathematics,Statistics,HOD,B.Ed M.A,9720000070,2018-09-16
+TCH0071,U5071,Aditi Verma,1990-07-11,Engineering,Digital Electronics,Lecturer,M.Tech,9720000071,2018-10-03
+TCH0072,U5072,Megha Verma,1991-12-18,Management,Business Analytics,Senior Lecturer,M.Sc,9720000072,2018-10-20
+TCH0073,U5073,Rashmi Verma,1992-05-25,Computer Science,Computer Networks,Assistant Professor,M.Sc B.Ed,9720000073,2018-11-06
+TCH0074,U5074,Divya Verma,1993-10-05,Information Technology,Cloud Computing,Associate Professor,MCA,9720000074,2018-11-23
+TCH0075,U5075,Simran Verma,1994-03-12,Commerce,Financial Management,HOD,MBA,9720000075,2018-12-10
+TCH0076,U5076,Tanvi Verma,1970-08-19,Business Administration,Operations Management,HOD,Ph.D,9720000076,2018-12-27
+TCH0077,U5077,Ishita Verma,1971-01-26,Arts,Sociology,Lecturer,M.Com,9720000077,2019-01-13
+TCH0078,U5078,Komal Verma,1972-06-06,Science,Environmental Science,Senior Lecturer,M.A,9720000078,2019-01-30
+TCH0079,U5079,Payal Verma,1973-11-13,Mathematics,Discrete Mathematics,Assistant Professor,M.E,9720000079,2019-02-16
+TCH0080,U5080,Sakshi Verma,1974-04-20,Engineering,Computer Architecture,Associate Professor,B.Ed M.A,9720000080,2019-03-05
+TCH0081,U5081,Amit Gupta,1975-09-27,Management,Strategic Management,Professor,M.Tech,9720000081,2019-03-22
+TCH0082,U5082,Rahul Gupta,1976-02-07,Computer Science,Artificial Intelligence,HOD,M.Sc,9720000082,2019-04-08
+TCH0083,U5083,Vikram Gupta,1977-07-14,Information Technology,Software Engineering,Lecturer,M.Sc B.Ed,9720000083,2019-04-25
+TCH0084,U5084,Sanjay Gupta,1978-12-21,Commerce,Taxation,Senior Lecturer,MCA,9720000084,2019-05-12
+TCH0085,U5085,Rajesh Gupta,1979-05-01,Business Administration,Entrepreneurship,Assistant Professor,MBA,9720000085,2019-05-29
+TCH0086,U5086,Manish Gupta,1980-10-08,Arts,Psychology,Associate Professor,Ph.D,9720000086,2019-06-15
+TCH0087,U5087,Nitin Gupta,1981-03-15,Science,Research Methodology,Professor,M.Com,9720000087,2019-07-02
+TCH0088,U5088,Anil Gupta,1982-08-22,Mathematics,Numerical Methods,HOD,M.A,9720000088,2019-07-19
+TCH0089,U5089,Suresh Gupta,1983-01-02,Engineering,Engineering Mechanics,Lecturer,M.E,9720000089,2019-08-05
+TCH0090,U5090,Rakesh Gupta,1984-06-09,Management,Organizational Behaviour,Senior Lecturer,B.Ed M.A,9720000090,2019-08-22
+TCH0091,U5091,Deepak Gupta,1985-11-16,Computer Science,Python Programming,Assistant Professor,M.Tech,9720000091,2019-09-08
+TCH0092,U5092,Mohit Gupta,1986-04-23,Information Technology,Web Technology,Associate Professor,M.Sc,9720000092,2019-09-25
+TCH0093,U5093,Varun Gupta,1987-09-03,Commerce,Accountancy,Professor,M.Sc B.Ed,9720000093,2019-10-12
+TCH0094,U5094,Arvind Gupta,1988-02-10,Business Administration,Marketing Management,HOD,MCA,9720000094,2019-10-29
+TCH0095,U5095,Prakash Gupta,1989-07-17,Arts,Economics,Lecturer,MBA,9720000095,2019-11-15
+TCH0096,U5096,Akash Gupta,1990-12-24,Science,Physics,Senior Lecturer,Ph.D,9720000096,2019-12-02
+TCH0097,U5097,Ravi Gupta,1991-05-04,Mathematics,Calculus,Assistant Professor,M.Com,9720000097,2019-12-19
+TCH0098,U5098,Kunal Gupta,1992-10-11,Engineering,Engineering Mathematics,Associate Professor,M.A,9720000098,2020-01-05
+TCH0099,U5099,Sameer Gupta,1993-03-18,Management,Finance,Professor,M.E,9720000099,2020-01-22
+TCH0100,U5100,Abhishek Gupta,1994-08-25,Computer Science,Data Structures,HOD,B.Ed M.A,9720000100,2020-02-08
+TCH0101,U5101,Neha Gupta,1970-01-05,Information Technology,Information Systems,Lecturer,M.Tech,9720000101,2020-02-25
+TCH0102,U5102,Priya Gupta,1971-06-12,Commerce,Business Studies,Senior Lecturer,M.Sc,9720000102,2020-03-13
+TCH0103,U5103,Pooja Gupta,1972-11-19,Business Administration,Human Resource Management,Assistant Professor,M.Sc B.Ed,9720000103,2020-03-30
+TCH0104,U5104,Shreya Gupta,1973-04-26,Arts,Political Science,Associate Professor,MCA,9720000104,2020-04-16
+TCH0105,U5105,Nisha Gupta,1974-09-06,Science,Chemistry,Professor,MBA,9720000105,2020-05-03
+TCH0106,U5106,Kavita Gupta,1975-02-13,Mathematics,Linear Algebra,HOD,Ph.D,9720000106,2020-05-20
+TCH0107,U5107,Anjali Gupta,1976-07-20,Engineering,Programming,Lecturer,M.Com,9720000107,2020-06-06
+TCH0108,U5108,Swati Gupta,1977-12-27,Management,Investment Management,Senior Lecturer,M.A,9720000108,2020-06-23
+TCH0109,U5109,Ritika Gupta,1978-05-07,Computer Science,Database Management,Assistant Professor,M.E,9720000109,2020-07-10
+TCH0110,U5110,Sneha Gupta,1979-10-14,Information Technology,Cyber Security,Associate Professor,B.Ed M.A,9720000110,2020-07-27
+TCH0111,U5111,Aditi Gupta,1980-03-21,Commerce,Economics,Professor,M.Tech,9720000111,2020-08-13
+TCH0112,U5112,Megha Gupta,1981-08-01,Business Administration,Business Communication,HOD,M.Sc,9720000112,2020-08-30
+TCH0113,U5113,Rashmi Gupta,1982-01-08,Arts,History,Lecturer,M.Sc B.Ed,9720000113,2020-09-16
+TCH0114,U5114,Divya Gupta,1983-06-15,Science,Biology,Senior Lecturer,MCA,9720000114,2020-10-03
+TCH0115,U5115,Simran Gupta,1984-11-22,Mathematics,Statistics,Assistant Professor,MBA,9720000115,2020-10-20
+TCH0116,U5116,Tanvi Gupta,1985-04-02,Engineering,Digital Electronics,Associate Professor,Ph.D,9720000116,2020-11-06
+TCH0117,U5117,Ishita Gupta,1986-09-09,Management,Business Analytics,Professor,M.Com,9720000117,2020-11-23
+TCH0118,U5118,Komal Gupta,1987-02-16,Computer Science,Computer Networks,HOD,M.A,9720000118,2020-12-10
+TCH0119,U5119,Payal Gupta,1988-07-23,Information Technology,Cloud Computing,Lecturer,M.E,9720000119,2020-12-27
+TCH0120,U5120,Sakshi Gupta,1989-12-03,Commerce,Financial Management,Senior Lecturer,B.Ed M.A,9720000120,2021-01-13
+TCH0121,U5121,Amit Mehta,1990-05-10,Business Administration,Operations Management,Assistant Professor,M.Tech,9720000121,2021-01-30
+TCH0122,U5122,Rahul Mehta,1991-10-17,Arts,Sociology,Associate Professor,M.Sc,9720000122,2021-02-16
+TCH0123,U5123,Vikram Mehta,1992-03-24,Science,Environmental Science,Professor,M.Sc B.Ed,9720000123,2021-03-05
+TCH0124,U5124,Sanjay Mehta,1993-08-04,Mathematics,Discrete Mathematics,HOD,MCA,9720000124,2021-03-22
+TCH0125,U5125,Rajesh Mehta,1994-01-11,Engineering,Computer Architecture,HOD,MBA,9720000125,2021-04-08
+TCH0126,U5126,Manish Mehta,1970-06-18,Management,Strategic Management,Senior Lecturer,Ph.D,9720000126,2021-04-25
+TCH0127,U5127,Nitin Mehta,1971-11-25,Computer Science,Artificial Intelligence,Assistant Professor,M.Com,9720000127,2021-05-12
+TCH0128,U5128,Anil Mehta,1972-04-05,Information Technology,Software Engineering,Associate Professor,M.A,9720000128,2021-05-29
+TCH0129,U5129,Suresh Mehta,1973-09-12,Commerce,Taxation,Professor,M.E,9720000129,2021-06-15
+TCH0130,U5130,Rakesh Mehta,1974-02-19,Business Administration,Entrepreneurship,HOD,B.Ed M.A,9720000130,2021-07-02
+TCH0131,U5131,Deepak Mehta,1975-07-26,Arts,Psychology,Lecturer,M.Tech,9720000131,2021-07-19
+TCH0132,U5132,Mohit Mehta,1976-12-06,Science,Research Methodology,Senior Lecturer,M.Sc,9720000132,2021-08-05
+TCH0133,U5133,Varun Mehta,1977-05-13,Mathematics,Numerical Methods,Assistant Professor,M.Sc B.Ed,9720000133,2021-08-22
+TCH0134,U5134,Arvind Mehta,1978-10-20,Engineering,Engineering Mechanics,Associate Professor,MCA,9720000134,2021-09-08
+TCH0135,U5135,Prakash Mehta,1979-03-27,Management,Organizational Behaviour,Professor,MBA,9720000135,2021-09-25
+TCH0136,U5136,Akash Mehta,1980-08-07,Computer Science,Python Programming,HOD,Ph.D,9720000136,2021-10-12
+TCH0137,U5137,Ravi Mehta,1981-01-14,Information Technology,Web Technology,Lecturer,M.Com,9720000137,2021-10-29
+TCH0138,U5138,Kunal Mehta,1982-06-21,Commerce,Accountancy,Senior Lecturer,M.A,9720000138,2021-11-15
+TCH0139,U5139,Sameer Mehta,1983-11-01,Business Administration,Marketing Management,Assistant Professor,M.E,9720000139,2021-12-02
+TCH0140,U5140,Abhishek Mehta,1984-04-08,Arts,Economics,Associate Professor,B.Ed M.A,9720000140,2021-12-19
+TCH0141,U5141,Neha Mehta,1985-09-15,Science,Physics,Professor,M.Tech,9720000141,2022-01-05
+TCH0142,U5142,Priya Mehta,1986-02-22,Mathematics,Calculus,HOD,M.Sc,9720000142,2022-01-22
+TCH0143,U5143,Pooja Mehta,1987-07-02,Engineering,Engineering Mathematics,Lecturer,M.Sc B.Ed,9720000143,2022-02-08
+TCH0144,U5144,Shreya Mehta,1988-12-09,Management,Finance,Senior Lecturer,MCA,9720000144,2022-02-25
+TCH0145,U5145,Nisha Mehta,1989-05-16,Computer Science,Data Structures,Assistant Professor,MBA,9720000145,2022-03-14
+TCH0146,U5146,Kavita Mehta,1990-10-23,Information Technology,Information Systems,Associate Professor,Ph.D,9720000146,2022-03-31
+TCH0147,U5147,Anjali Mehta,1991-03-03,Commerce,Business Studies,Professor,M.Com,9720000147,2022-04-17
+TCH0148,U5148,Swati Mehta,1992-08-10,Business Administration,Human Resource Management,HOD,M.A,9720000148,2022-05-04
+TCH0149,U5149,Ritika Mehta,1993-01-17,Arts,Political Science,Lecturer,M.E,9720000149,2022-05-21
+TCH0150,U5150,Sneha Mehta,1994-06-24,Science,Chemistry,HOD,B.Ed M.A,9720000150,2022-06-07
+TCH0151,U5151,Aditi Mehta,1970-11-04,Mathematics,Linear Algebra,Assistant Professor,M.Tech,9720000151,2022-06-24
+TCH0152,U5152,Megha Mehta,1971-04-11,Engineering,Programming,Associate Professor,M.Sc,9720000152,2022-07-11
+TCH0153,U5153,Rashmi Mehta,1972-09-18,Management,Investment Management,Professor,M.Sc B.Ed,9720000153,2022-07-28
+TCH0154,U5154,Divya Mehta,1973-02-25,Computer Science,Database Management,HOD,MCA,9720000154,2022-08-14
+TCH0155,U5155,Simran Mehta,1974-07-05,Information Technology,Cyber Security,Lecturer,MBA,9720000155,2022-08-31
+TCH0156,U5156,Tanvi Mehta,1975-12-12,Commerce,Economics,Senior Lecturer,Ph.D,9720000156,2022-09-17
+TCH0157,U5157,Ishita Mehta,1976-05-19,Business Administration,Business Communication,Assistant Professor,M.Com,9720000157,2022-10-04
+TCH0158,U5158,Komal Mehta,1977-10-26,Arts,History,Associate Professor,M.A,9720000158,2022-10-21
+TCH0159,U5159,Payal Mehta,1978-03-06,Science,Biology,Professor,M.E,9720000159,2022-11-07
+TCH0160,U5160,Sakshi Mehta,1979-08-13,Mathematics,Statistics,HOD,B.Ed M.A,9720000160,2022-11-24
+TCH0161,U5161,Amit Kapoor,1980-01-20,Engineering,Digital Electronics,Lecturer,M.Tech,9720000161,2022-12-11
+TCH0162,U5162,Rahul Kapoor,1981-06-27,Management,Business Analytics,Senior Lecturer,M.Sc,9720000162,2022-12-28
+TCH0163,U5163,Vikram Kapoor,1982-11-07,Computer Science,Computer Networks,Assistant Professor,M.Sc B.Ed,9720000163,2023-01-14
+TCH0164,U5164,Sanjay Kapoor,1983-04-14,Information Technology,Cloud Computing,Associate Professor,MCA,9720000164,2023-01-31
+TCH0165,U5165,Rajesh Kapoor,1984-09-21,Commerce,Financial Management,Professor,MBA,9720000165,2023-02-17
+TCH0166,U5166,Manish Kapoor,1985-02-01,Business Administration,Operations Management,HOD,Ph.D,9720000166,2023-03-06
+TCH0167,U5167,Nitin Kapoor,1986-07-08,Arts,Sociology,Lecturer,M.Com,9720000167,2023-03-23
+TCH0168,U5168,Anil Kapoor,1987-12-15,Science,Environmental Science,Senior Lecturer,M.A,9720000168,2023-04-09
+TCH0169,U5169,Suresh Kapoor,1988-05-22,Mathematics,Discrete Mathematics,Assistant Professor,M.E,9720000169,2023-04-26
+TCH0170,U5170,Rakesh Kapoor,1989-10-02,Engineering,Computer Architecture,Associate Professor,B.Ed M.A,9720000170,2023-05-13
+TCH0171,U5171,Deepak Kapoor,1990-03-09,Management,Strategic Management,Professor,M.Tech,9720000171,2023-05-30
+TCH0172,U5172,Mohit Kapoor,1991-08-16,Computer Science,Artificial Intelligence,HOD,M.Sc,9720000172,2023-06-16
+TCH0173,U5173,Varun Kapoor,1992-01-23,Information Technology,Software Engineering,Lecturer,M.Sc B.Ed,9720000173,2023-07-03
+TCH0174,U5174,Arvind Kapoor,1993-06-03,Commerce,Taxation,Senior Lecturer,MCA,9720000174,2023-07-20
+TCH0175,U5175,Prakash Kapoor,1994-11-10,Business Administration,Entrepreneurship,HOD,MBA,9720000175,2023-08-06
+TCH0176,U5176,Akash Kapoor,1970-04-17,Arts,Psychology,Associate Professor,Ph.D,9720000176,2023-08-23
+TCH0177,U5177,Ravi Kapoor,1971-09-24,Science,Research Methodology,Professor,M.Com,9720000177,2023-09-09
+TCH0178,U5178,Kunal Kapoor,1972-02-04,Mathematics,Numerical Methods,HOD,M.A,9720000178,2023-09-26
+TCH0179,U5179,Sameer Kapoor,1973-07-11,Engineering,Engineering Mechanics,Lecturer,M.E,9720000179,2023-10-13
+TCH0180,U5180,Abhishek Kapoor,1974-12-18,Management,Organizational Behaviour,Senior Lecturer,B.Ed M.A,9720000180,2023-10-30
+TCH0181,U5181,Neha Kapoor,1975-05-25,Computer Science,Python Programming,Assistant Professor,M.Tech,9720000181,2023-11-16
+TCH0182,U5182,Priya Kapoor,1976-10-05,Information Technology,Web Technology,Associate Professor,M.Sc,9720000182,2023-12-03
+TCH0183,U5183,Pooja Kapoor,1977-03-12,Commerce,Accountancy,Professor,M.Sc B.Ed,9720000183,2023-12-20
+TCH0184,U5184,Shreya Kapoor,1978-08-19,Business Administration,Marketing Management,HOD,MCA,9720000184,2024-01-06
+TCH0185,U5185,Nisha Kapoor,1979-01-26,Arts,Economics,Lecturer,MBA,9720000185,2024-01-23
+TCH0186,U5186,Kavita Kapoor,1980-06-06,Science,Physics,Senior Lecturer,Ph.D,9720000186,2024-02-09
+TCH0187,U5187,Anjali Kapoor,1981-11-13,Mathematics,Calculus,Assistant Professor,M.Com,9720000187,2024-02-26
+TCH0188,U5188,Swati Kapoor,1982-04-20,Engineering,Engineering Mathematics,Associate Professor,M.A,9720000188,2024-03-14
+TCH0189,U5189,Ritika Kapoor,1983-09-27,Management,Finance,Professor,M.E,9720000189,2024-03-31
+TCH0190,U5190,Sneha Kapoor,1984-02-07,Computer Science,Data Structures,HOD,B.Ed M.A,9720000190,2024-04-17
+TCH0191,U5191,Aditi Kapoor,1985-07-14,Information Technology,Information Systems,Lecturer,M.Tech,9720000191,2024-05-04
+TCH0192,U5192,Megha Kapoor,1986-12-21,Commerce,Business Studies,Senior Lecturer,M.Sc,9720000192,2024-05-21
+TCH0193,U5193,Rashmi Kapoor,1987-05-01,Business Administration,Human Resource Management,Assistant Professor,M.Sc B.Ed,9720000193,2024-06-07
+TCH0194,U5194,Divya Kapoor,1988-10-08,Arts,Political Science,Associate Professor,MCA,9720000194,2024-06-24
+TCH0195,U5195,Simran Kapoor,1989-03-15,Science,Chemistry,Professor,MBA,9720000195,2024-07-11
+TCH0196,U5196,Tanvi Kapoor,1990-08-22,Mathematics,Linear Algebra,HOD,Ph.D,9720000196,2024-07-28
+TCH0197,U5197,Ishita Kapoor,1991-01-02,Engineering,Programming,Lecturer,M.Com,9720000197,2024-08-14
+TCH0198,U5198,Komal Kapoor,1992-06-09,Management,Investment Management,Senior Lecturer,M.A,9720000198,2024-08-31
+TCH0199,U5199,Payal Kapoor,1993-11-16,Computer Science,Database Management,Assistant Professor,M.E,9720000199,2024-09-17
+TCH0200,U5200,Sakshi Kapoor,1994-04-23,Information Technology,Cyber Security,HOD,B.Ed M.A,9720000200,2024-10-04

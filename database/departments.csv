@@ -1,0 +1,7 @@
+department_id,department_name,hod,established_year,contact_email
+DEP001,Computer Science,,2010,csdept@ums.edu
+DEP002,Commerce,,2012,commerce@ums.edu
+DEP003,Science,,2008,science@ums.edu
+DEP004,Arts,,2008,arts@ums.edu
+DEP005,Information Technology,,2015,itdept@ums.edu
+DEP006,Business Administration,,2011,bba@ums.edu
